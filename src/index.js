@@ -21,3 +21,5 @@ if (nivelXpHeroi <= 1000){
     rankXp = "Radiante"
 }
 console.log("O Herói de nome " + nomeHeroi + " está no nível de " + nivelXpHeroi + " de xp" + ", sendo assim, o " + nomeHeroi + " está no rank " + rankXp + " também.")
+
+console.log("obrigado por participar do desafio, espero que tenha gostado e aprendido algo novo com ele. Até a próxima!")
